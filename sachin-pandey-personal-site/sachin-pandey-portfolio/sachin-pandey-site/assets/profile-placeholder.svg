@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420" width="420" height="420" role="img" aria-label="Profile photo placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1730"/>
+      <stop offset="0.55" stop-color="#101a35"/>
+      <stop offset="1" stop-color="#1a1030"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.32" r="0.6">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="420" height="420" fill="url(#bg)"/>
+  <rect width="420" height="420" fill="url(#glow)"/>
+
+  <!-- grid lines -->
+  <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+    <path d="M0 70h420M0 140h420M0 210h420M0 280h420M0 350h420"/>
+    <path d="M70 0v420M140 0v420M210 0v420M280 0v420M350 0v420"/>
+  </g>
+
+  <!-- avatar silhouette -->
+  <circle cx="210" cy="168" r="62" fill="url(#accent)" fill-opacity="0.22" stroke="url(#accent)" stroke-width="2"/>
+  <path d="M210 106a42 42 0 1 1 0 84 42 42 0 0 1 0-84z" fill="#8ea9c9" fill-opacity="0.55"/>
+  <path d="M110 330c0-52 45-88 100-88s100 36 100 88v14H110z" fill="#8ea9c9" fill-opacity="0.45"/>
+
+  <!-- label -->
+  <rect x="118" y="352" width="184" height="34" rx="17" fill="#060a14" fill-opacity="0.75" stroke="#3b82f6" stroke-opacity="0.5"/>
+  <text x="210" y="374" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600" fill="#cfe0f5" letter-spacing="0.4">ADD YOUR PHOTO</text>
+</svg>
